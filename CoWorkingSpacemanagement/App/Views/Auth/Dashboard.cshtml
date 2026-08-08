@@ -1,0 +1,15 @@
+﻿@{
+    ViewBag.Title = "Dashboard";
+}
+
+<h2>Welcome, @ViewBag.UserName!</h2>
+<p>Role: @ViewBag.Role</p>
+
+<p>This is your dashboard. You can now access your Workspaces and Bookings.</p>
+
+<div class="mb-3">
+    <a asp-controller="Workspaces" asp-action="Index" class="btn btn-info">View Workspaces</a>
+    <a asp-controller="Bookings" asp-action="Index" class="btn btn-success">View My Bookings</a>
+    <a class="btn btn-info" href="/Users">View Users</a>
+    <a asp-controller="Auth" asp-action="Logout" class="btn btn-danger">Logout</a>
+</div>

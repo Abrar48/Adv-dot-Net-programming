@@ -1,0 +1,62 @@
+﻿@model IEnumerable<BLL.DTOs.WorkspaceDTO>
+
+@{
+    ViewData["Title"] = "Workspaces";
+}
+
+<h2>Workspace List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Workspace</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Capacity</th>
+            <th>Hourly Rate</th>
+            <th>Status</th>
+            <th style="width: 250px;">Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Type</td>
+                    <td>@item.Capacity</td>
+                    <td>@item.HourlyRate</td>
+                    <td>
+                        @if (item.IsActive)
+                        {
+                            <span class="badge bg-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Inactive</span>
+                        }
+                    </td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm">Details</a>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">No workspace found.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Auth" asp-action="Dashboard" class="btn btn-secondary">Back to Dashboard</a>

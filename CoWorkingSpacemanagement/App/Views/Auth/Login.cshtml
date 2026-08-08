@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Login";
+}
+
+<h2>Login</h2>
+
+@if (TempData["Msg"] != null)
+{
+    <p style="color:red;">@TempData["Msg"]</p>
+}
+
+<form method="post" asp-controller="Auth" asp-action="Login">
+    <div class="form-group">
+        <input type="email" name="Email" placeholder="Email" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <input type="password" name="Password" placeholder="Password" class="form-control" required />
+    </div>
+
+    <br />
+
+    <div class="form-group">
+        <input type="submit" class="btn btn-primary" value="Login" />
+    </div>
+</form>
+
+<p>Don't have an account? <a asp-controller="Auth" asp-action="Registration">Register here</a></p>

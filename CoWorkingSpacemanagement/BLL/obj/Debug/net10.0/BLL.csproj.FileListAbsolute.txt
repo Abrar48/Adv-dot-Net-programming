@@ -1,0 +1,15 @@
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\bin\Debug\net10.0\BLL.deps.json
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\bin\Debug\net10.0\BLL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\bin\Debug\net10.0\BLL.pdb
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\bin\Debug\net10.0\DAL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\bin\Debug\net10.0\DAL.pdb
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.csproj.AssemblyReference.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.AssemblyInfoInputs.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.AssemblyInfo.cs
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.csproj.CoreCompileInputs.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.csproj.Up2Date
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\refint\BLL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\BLL.pdb
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\BLL\obj\Debug\net10.0\ref\BLL.dll

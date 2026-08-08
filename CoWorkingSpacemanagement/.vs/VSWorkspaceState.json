@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\App",
+    "\\App\\Controllers",
+    "\\App\\Views",
+    "\\App\\Views\\Auth",
+    "\\App\\Views\\Bookings",
+    "\\DAL",
+    "\\DAL\\Repos"
+  ],
+  "SelectedNode": "\\App",
+  "PreviewInSolutionExplorer": false
+}

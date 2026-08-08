@@ -1,0 +1,46 @@
+﻿@model BLL.DTOs.UserDTO
+
+@{
+    ViewData["Title"] = "Edit User";
+}
+
+<h2>Edit User</h2>
+
+<form asp-action="Edit" method="post">
+    <input asp-for="Id" type="hidden" />
+
+    <div class="mb-3">
+        <input asp-for="Name" placeholder="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="Email" placeholder="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="Password" type="password" placeholder="Password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="ConfPassword" type="password" placeholder="Confirm Password" class="form-control" />
+        <span asp-validation-for="ConfPassword" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <select asp-for="Role" class="form-select">
+            <option value="User" selected="@Model.Role == " User"">User</option>
+            <option value="Admin" selected="@Model.Role == " Admin"">Admin</option>
+        </select>
+        <span asp-validation-for="Role" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</form>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

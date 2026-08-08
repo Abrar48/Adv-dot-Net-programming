@@ -1,0 +1,14 @@
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\bin\Debug\net10.0\DAL.deps.json
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\bin\Debug\net10.0\DAL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\bin\Debug\net10.0\DAL.pdb
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\refint\DAL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.pdb
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\ref\DAL.dll
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\bin\Debug\net10.0\DAL.runtimeconfig.json
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.csproj.AssemblyReference.cache
+G:\AIUB New\.Net\Project demo\demo\CoWorkingSpacemanagement\DAL\obj\Debug\net10.0\DAL.genruntimeconfig.cache

@@ -1,0 +1,694 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\WorkspacesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Controllers\\WorkspacesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Auth\\Registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\BookingsRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Repos\\BookingsRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Bookings\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Bookings\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Bookings\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Bookings\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Bookings\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\BookingsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Controllers\\BookingsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Users\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Auth\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Users\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Users\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Users\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Users\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Workspaces\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\BLL.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\BLL.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Workspaces\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Workspaces\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\UserDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\DTOs\\UserDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Workspaces\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Workspaces\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\PasswordMatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Validations\\PasswordMatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\UniqueEmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Validations\\UniqueEmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\WorkspaceDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\DTOs\\WorkspaceDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Views\\Auth\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\BookingDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\DTOs\\BookingDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\MapperConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\MapperConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\UsersService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Services\\UsersService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\BookingsServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Services\\BookingsServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\UsersRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Repos\\UsersRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\WorkspacesService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Services\\WorkspacesService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\EF\\Tables\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Workspace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\EF\\Tables\\Workspace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\EF\\Tables\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\WorkspacesRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Repos\\WorkspacesRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\App.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App\\App.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "App\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "App\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:55:18.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkspacesController.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\WorkspacesController.cs",
+              "RelativeDocumentMoniker": "App\\Controllers\\WorkspacesController.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\WorkspacesController.cs",
+              "RelativeToolTip": "App\\Controllers\\WorkspacesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:50:10.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Registration.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Auth\\Registration.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Registration.cshtml",
+              "RelativeToolTip": "App\\Views\\Auth\\Registration.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T15:22:09.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingsRepo.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\BookingsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\BookingsRepo.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\BookingsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\BookingsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:25:41.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Details.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Bookings\\Details.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Details.cshtml",
+              "RelativeToolTip": "App\\Views\\Bookings\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:34:29.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Delete.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Bookings\\Delete.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Delete.cshtml",
+              "RelativeToolTip": "App\\Views\\Bookings\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:33:59.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Edit.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Bookings\\Edit.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Edit.cshtml",
+              "RelativeToolTip": "App\\Views\\Bookings\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:33:35.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Bookings\\Create.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "App\\Views\\Bookings\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:28:33.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Bookings\\Index.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Bookings\\Index.cshtml",
+              "RelativeToolTip": "App\\Views\\Bookings\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:28:02.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "App\\Controllers\\BookingsController.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "App\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:50:55.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "App\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:17:40.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Auth\\Dashboard.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Dashboard.cshtml",
+              "RelativeToolTip": "App\\Views\\Auth\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T15:08:07.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Users\\Details.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "App\\Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:18:04.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "App\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:17:06.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Users\\Create.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "App\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:16:23.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Users\\Index.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "App\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T18:15:46.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Create.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Workspaces\\Create.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Create.cshtml",
+              "RelativeToolTip": "App\\Views\\Workspaces\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T07:58:03.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T16:01:00.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Delete.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Workspaces\\Delete.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Delete.cshtml",
+              "RelativeToolTip": "App\\Views\\Workspaces\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:01:46.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Index.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Workspaces\\Index.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Index.cshtml",
+              "RelativeToolTip": "App\\Views\\Workspaces\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T07:57:09.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "App\\Controllers\\UsersController.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "App\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:49:30.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\UserDTO.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:59:03.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Edit.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Workspaces\\Edit.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Edit.cshtml",
+              "RelativeToolTip": "App\\Views\\Workspaces\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:01:16.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Details.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Workspaces\\Details.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Workspaces\\Details.cshtml",
+              "RelativeToolTip": "App\\Views\\Workspaces\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:02:16.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PasswordMatch.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\PasswordMatch.cs",
+              "RelativeDocumentMoniker": "BLL\\Validations\\PasswordMatch.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\PasswordMatch.cs",
+              "RelativeToolTip": "BLL\\Validations\\PasswordMatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:41:22.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UniqueEmail.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\UniqueEmail.cs",
+              "RelativeDocumentMoniker": "BLL\\Validations\\UniqueEmail.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Validations\\UniqueEmail.cs",
+              "RelativeToolTip": "BLL\\Validations\\UniqueEmail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:41:52.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WorkspaceDTO.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\WorkspaceDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\WorkspaceDTO.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\WorkspaceDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\WorkspaceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:02:12.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "App\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "App\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-17T15:07:02.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\BookingDTO.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\DTOs\\BookingDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\BookingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:03:16.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Program.cs",
+              "RelativeDocumentMoniker": "App\\Program.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\Program.cs",
+              "RelativeToolTip": "App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:53:27.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\appsettings.json",
+              "RelativeDocumentMoniker": "App\\appsettings.json",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\appsettings.json",
+              "RelativeToolTip": "App\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T16:09:48.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MapperConfig.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\MapperConfig.cs",
+              "RelativeDocumentMoniker": "BLL\\MapperConfig.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\MapperConfig.cs",
+              "RelativeToolTip": "BLL\\MapperConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:59:40.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\UsersService.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\UsersService.cs",
+              "RelativeToolTip": "BLL\\Services\\UsersService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwDcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:10:58.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BookingsServices.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\BookingsServices.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\BookingsServices.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\BookingsServices.cs",
+              "RelativeToolTip": "BLL\\Services\\BookingsServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:12:11.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UsersRepo.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\UsersRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UsersRepo.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\UsersRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UsersRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:13:08.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WorkspacesService.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\WorkspacesService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\WorkspacesService.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\BLL\\Services\\WorkspacesService.cs",
+              "RelativeToolTip": "BLL\\Services\\WorkspacesService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:11:32.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Booking.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Booking.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Booking.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:09:01.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Workspace.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Workspace.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Workspace.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\Workspace.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Workspace.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:09:38.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "User.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\User.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\EF\\Tables\\User.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:09:31.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WorkspacesRepo.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\WorkspacesRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\WorkspacesRepo.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Repos\\WorkspacesRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\WorkspacesRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T07:24:45.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "App.csproj",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\App.csproj",
+              "RelativeDocumentMoniker": "App\\App.csproj",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\App\\App.csproj",
+              "RelativeToolTip": "App\\App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T16:00:09.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "DAL\\Class1.cs",
+              "ToolTip": "G:\\AIUB New\\.Net\\Project demo\\demo\\CoWorkingSpacemanagement\\DAL\\Class1.cs",
+              "RelativeToolTip": "DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T15:59:55.393Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
